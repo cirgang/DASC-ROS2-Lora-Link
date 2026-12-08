@@ -4,6 +4,8 @@ This uses an ESP32 to communicate between a Rylr998 over UART(Serial 2)
 
 The board sends and receives data over USB(Serial 1) through a host computer
 
+Connect the SSD1306 SDA,SCL to ESP32 pins 21,22. Connect LoRa (TX,RX) to ESP32 pins (RX2,TX2). Optional LED on Pin 2
+
 <p>A received packet is of the form:</p>
 
 <p>typedef struct msgPacket{</p>
